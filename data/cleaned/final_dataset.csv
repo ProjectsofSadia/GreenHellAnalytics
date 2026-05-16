@@ -1,0 +1,131 @@
+Position,CarNo,Class,TeamCarDetails,Manufacturer,Laps,BestTime,LapTimeSeconds,AverageKph
+1,1,SP 9,"SP 9 E: Scherer Sport PHX, 49769 Audi R8 LMS GT3 evo II",Audi,9,8:14.162,494.162,184.88
+2,48,SP 9,"SP 9 E: BLACK FALCON Team EAE, 51399 Porsche 911 GT3 R (992)",Porsche,9,8:18.895,498.895,183.126
+3,98,SP 9,"SP 9 E: ROWE RACING, 38797 BMW M4 GT3 EVO",BMW,10,8:19.181,499.181,183.021
+4,54,SP 9,"SP 9 E: Dinamic GT SRL, 498633 Porsche 911 GT3 R (992)",Porsche,9,8:19.377,499.377,182.95
+5,33,SP 9,"SP 9 E: Falken Motorsports, 42330 Porsche 911 GT3 R (992)",Porsche,8,8:19.801,499.801,182.794
+6,34,SP 9,"SP 9 E: Walkenhorst Motorsport, Aston Martin Vantage AMR GT3 EVO",Aston Martin,9,8:19.899,499.899,182.759
+7,14,SP 9,"SP 9 E: Mercedes-AMG Team GetSpeed, 42478 Mercedes-AMG GT3",Mercedes,8,8:20.152,500.152,182.666
+8,35,SP 9,"SP 9 E: Walkenhorst Motorsport, Aston Martin Vantage AMR GT3 EVO",Aston Martin,8,8:20.369,500.369,182.587
+9,27,SP 9,"SP 9 E: Red Bull Team ABT, 41625 Lamborghini Huracan GT3 EVO2",Lamborghini,6,8:20.643,500.64300000000003,182.487
+10,37,SP 9,"SP 9 E: PROsport Racing GmbH, 49755 Aston Martin Vantage AMR GT3",Aston Martin,8,8:21.950,501.95,182.012
+11,44,SP 9,"SP 9 E: Falken Motorsports, 42330 Porsche 911 GT3 R (992)",Porsche,8,8:22.015,502.015,181.988
+12,17,SP 9,"SP 9 E: Mercedes-AMG Team GetSpeed, 42478 Mercedes-AMG GT3",Mercedes,8,8:23.660,503.66,181.394
+13,911,SP 9,"SP 9 E: Manthey EMA, 48284 Porsche 911 GT3 R (992)",Porsche,9,8:23.703,503.703,181.378
+14,45,SP 9,"SP 9 E: REALIZE KONDO RACING with Rinaldi, 50740 Ferrari 296 GT3",Ferrari,8,8:24.085,504.085,181.241
+15,64,SP 9,"SP 9 E: HRT Ford Performance, 49664 Ford Mustang GT3",Ford,9,8:24.178,504.178,181.207
+16,28,SP 9,"SP 9 E: ABT Sportsline, 52956 Lamborghini Huracan GT3 EVO2",Lamborghini,3,8:24.223,504.223,181.191
+17,84,SP 9,"SP 9 E: Eastalent Racing Team, BA011 Audi R8 LMS GT3 evo II",Audi,11,8:24.278,504.278,181.171
+18,7,SP 9,"SP 9 E: Konrad Motorsport GmbH, BA009 Lamborghini Huracan GT3",Lamborghini,8,8:24.867,504.867,180.96
+19,8,SP 9,"SP 9 E: JUTA Racing, 2025-PA/50 Audi R8 LMS GT3 evo II",Audi,8,8:25.366,505.366,180.781
+20,11,SP 9,"SP 9 E: SR Motorsport by Schnitzelalm, 38255 Mercedes-AMG GT3",Mercedes,7,8:25.617,505.617,180.692
+21,63,SP 9,"SP 9 E: HRT Ford Performance, 49664 Ford Mustang GT3",Ford,7,8:26.082,506.082,180.526
+22,55,SP 9,"SP 9 E: Hankook Competition Europe GmbH, KARA2025TEAM Porsche 911 GT3 R (992)",Porsche,9,8:30.962,510.962,178.802
+23,948,Cup 2,"Cup 2 E: 48 LOSCH Motorsport by BLACK FALCON, A1754 Porsche 911 GT3 Cup (992)",Porsche,11,8:31.230,511.23,178.708
+24,901,Cup 2,"Cup 2 E: SRS Team Sorg Rennsport, 38068 Porsche 911 GT3 Cup (992)",Porsche,4,8:32.360,512.36,178.314
+25,65,SP 9,"SP 9 E: HRT Ford Performance, 49664 Ford Mustang GT3",Ford,3,8:32.474,512.474,178.274
+26,900,Cup 2,"Cup 2 E: BLACK FALCON Team ZIMMERMANN, 51397 Porsche 911 GT3 Cup (992)",Porsche,11,8:35.446,515.446,177.246
+27,786,SP 9,"SP 9 E: Renazzo Motorsport Team, E-C-009 Lamborghini Huracan GT3 EVO2",Lamborghini,5,8:36.015,516.015,177.051
+28,918,Cup 2,"Cup 2 E: Mühlner Motorsport, 910354 Porsche 911 GT3 Cup (992)",Porsche,8,8:39.017,519.017,176.027
+29,94,Cup 2,"Cup 2 E: Sante Royale Racing Team, BA039 Porsche 911 GT3 Cup (992)",Porsche,9,8:41.604,521.604,175.154
+30,644,AT2,"AT2 E: Max Kruse Racing, 42051 Porsche 911 GT3 Cup (992)",Porsche,5,8:43.231,523.231,174.609
+31,927,Cup 2,"Cup 2 E: Max Kruse Racing, 42051 Porsche 911 GT3 Cup (992)",Porsche,9,8:44.600,524.6,174.153
+32,347,SP-PRO,"SP-PRO E: Nordique Racing, 49181 Porsche 911 GT3 CUP MR",Porsche,7,8:45.434,525.434,173.877
+33,777,Cup 2,"Cup 2 E: RPM Racing, 38064 Porsche 911 GT3 Cup (992)",Porsche,9,8:46.146,526.146,173.642
+34,59,SP 8T,"SP 8T E: Dörr Motorsport, McLaren Artura Trophy Evo",McLaren,4,8:48.918,528.918,172.732
+35,110,SP 8T,"SP 8T E: TOYOTA GAZOO ROOKIE Racing, 834370780350 Toyota GR Supra GT4 EVO2",Toyota,6,8:51.432,531.432,171.914
+36,320,AT2,"AT2 E: Four Motors GmbH, 53953 Porsche 911 GT3 Cup (992)",Porsche,9,8:52.710,532.71,171.502
+37,718,AT2,"AT2 E: Manthey Racing GmbH, 45627 Porsche 718 Cayman GT4 RS CS M",Porsche,7,8:53.018,533.018,171.403
+38,50,SP 9,"SP 9 E: équipe vitesse, 42062 Audi R8 LMS GT3 evo II",Audi,6,8:53.958,533.958,171.101
+39,919,Cup 2,Cup 2 Porsche 911 GT3 Cup (992),Porsche,9,8:54.651,534.651,170.879
+40,150,SP 8T,"SP 8T E: Team BILSTEIN by BLACK FALCON, 42106 BMW M4 GT4 EVO (G82)",BMW,8,8:54.830,534.83,170.822
+41,904,Cup 2,"Cup 2 E: Mühlner Motorsport, 910354 Porsche 911 GT3 Cup (992)",Porsche,8,8:56.256,536.256,170.368
+42,830,TCR,"TCR E: Hyundai Motorsport/ Target Competition, 41097 Hyundai Motor Company Elantra N TCR",Hyundai,9,8:58.685,538.685,169.6
+43,66,SP 8T,"SP 8T E: ME Motorsport, BMW M4 GT4 (G82)",BMW,8,9:02.028,542.028,168.554
+44,30,SP 9,"SP 9 E: Walkenhorst Motorsport, Aston Martin Vantage AMR GT3 EVO",Aston Martin,6,9:02.703,542.703,168.344
+45,959,Cup 3,"Cup 3 E: SRS Team Sorg Rennsport, 38068 Porsche 718 Cayman GT4 Clubsport (Typ 982)",Porsche,8,9:02.779,542.779,168.32
+46,175,SP 10,"SP 10 E: PROsport Racing GmbH, 49755 Aston Martin Vantage AMR GT4",Aston Martin,9,9:02.954,542.954,168.266
+47,88,SP 4T,"SP 4T E: SUBARU TECNICA INTERNATIONAL, 7302 7634 03 Subaru WRX",Subaru,5,9:02.986,542.986,168.256
+48,160,SP 8T,"SP 8T E: Nordic Racing, 49181 Toyota GR Supra GT4 EVO 2023",Toyota,8,9:04.339,544.339,167.838
+49,929,Cup 2,"Cup 2 E: KKrämer Racing UG & Co KG, 48529 Porsche 911 GT3 Cup (992)",Porsche,2,9:04.392,544.392,167.822
+50,831,TCR,"TCR E: Hyundai Motorsport/Target Competition, 41097 Hyundai Motor Company Elantra N TCR",Hyundai,9,9:05.063,545.063,167.615
+51,19,AT3,"AT3 E: Max Kruse Racing, 42051 VW Golf GTI Clubsport 24h",VW,7,9:05.418,545.418,167.506
+52,70,SP 7,"SP 7 E: BLACK FALCON Team ZIMMERMANN, 51397 Porsche 718 Cayman GT4 RS CS",Porsche,10,9:06.056,546.056,167.31
+53,962,Cup 3,"Cup 3 E: W&S Motorsport, 38911 Porsche 718 Cayman GT4 Clubsport (Typ 982)",Porsche,6,9:06.160,546.16,167.278
+54,76,AT3,"AT3 E: Max Kruse Racing, 42051 VW Golf GTI Clubsport 24h",VW,4,9:06.611,546.611,167.14
+55,888,AT3,"AT3 E: Hofor Racing by Bonk Motorsport, 127 BMW M4 GT4 EVO (G82)",BMW,9,9:08.143,548.143,166.673
+56,187,SP 10,"SP 10 E: FK Performance Motorsport, 48487 BMW M4 GT4 (G82)",BMW,6,9:09.751,549.751,166.186
+57,67,SP 10,"SP 10 E: AV Racing by BLACK FALCON, A0C3052 BMW M4 GT4 EVO (G82)",BMW,9,9:10.020,550.02,166.105
+58,146,AT3,"AT3 E: GITI TIRE MOTORSPORT BY WS RACING, 39165 BMW M4 GT4 (G82)",BMW,10,9:11.244,551.244,165.736
+59,633,AT3,"AT3 E: Four Motors GmbH, 53953 Porsche 718 Cayman GT4 Clubsport (Typ 982)",Porsche,8,9:14.682,554.682,164.708
+60,140,SP 8T,"SP 8T E: PROsport Racing GmbH, 49755 Aston Martin Vantage AMR GT4",Aston Martin,6,9:16.919,556.919,164.047
+61,977,Cup 3,Cup 3 Porsche 718 Cayman GT4 Clubsport (Typ 982),Porsche,6,9:17.585,557.585,163.851
+62,111,SP 10,"SP 10 E: SR Motorsport by Schnitzelalm, 38255 Mercedes-AMG GT4",Mercedes,9,9:18.937,558.937,163.455
+63,164,SP 10,"SP 10 E: W&S Motorsport, 38911 Porsche 718 Cayman GT4 RS CS",Porsche,8,9:19.078,559.078,163.413
+64,189,SP 8T,"SP 8T E: Hofor Racing by Bonk Motorsport, 127 BMW M4 GT4 EVO (G82)",BMW,9,9:20.286,560.2860000000001,163.061
+65,941,Cup 3,"Cup 3 E: Adrenalin Motorsport Team Mainhattan Wheels, 41637Porsche 718 Cayman GT4 Clubsport (Typ 982)",Porsche,9,9:21.594,561.594,162.681
+66,74,SP 10,"SP 10 E: Walkenhorst Motorsport, Aston Martin Vantage AMR GT4 Evo",Aston Martin,7,9:22.596,562.596,162.391
+67,909,SP 7,SP 7 Porsche 911 GT3 Cup (991),Porsche,7,9:23.025,563.025,162.268
+68,179,SP 10,"SP 10 E: Dörr Motorsport, Aston Martin Vantage AMR GT4",Aston Martin,6,9:23.084,563.084,162.251
+69,949,Cup 3,"Cup 3 E: SRS Team Sorg Rennsport, 38068 Porsche 718 Cayman GT4 Clubsport (Typ 982)",Porsche,8,9:23.255,563.255,162.201
+70,982,Cup 3,"Cup 3 E: W&S Motorsport, 38911 Porsche 718 Cayman GT4 Clubsport (Typ 982)",Porsche,8,9:23.323,563.323,162.182
+71,77,SP 7,"SP 7 E: BSL Racing Team, 99 Porsche 718 Cayman GT4 RS CS",Porsche,9,9:24.195,564.195,161.931
+72,169,SP 10,"SP 10 E: Dörr Motorsport, Aston Martin Vantage AMR GT4",Aston Martin,6,9:25.310,565.31,161.612
+73,939,Cup 3,"Cup 3 E: Mühlner Motorsport, 910354 Porsche 718 Cayman GT4 Clubsport (Typ 982)",Porsche,8,9:27.215,567.215,161.069
+74,932,Cup 3,"Cup 3 E: Breakell Racing, 373134 Porsche 718 Cayman GT4 Clubsport (Typ 982)",Porsche,8,9:34.274,574.274,159.089
+75,170,SP 10,"SP 10 E: Nordique Racing, 49181 Toyota GR Supra GT4 EVO2",Toyota,7,9:37.878,577.878,158.097
+76,420,AT3,"AT3 E: Four Motors GmbH, 53953 Porsche 718 Cayman GT4 Clubsport (Typ 982)",Porsche,9,9:38.696,578.696,157.874
+77,978,Cup 3,"Cup 3 E: KKrämer Racing UG & Co KG, 48529 Porsche 718 Cayman GT4 Clubsport (Typ 982)*",Porsche,6,9:39.396,579.396,157.683
+78,969,Cup 3,"Cup 3 E: SRS Team Sorg Rennsport, 38068 Porsche 718 Cayman GT4 Clubsport (Typ 982)",Porsche,6,9:39.678,579.678,157.606
+79,109,SP 2T,"SP 2T E: TOYOTA GAZOO ROOKIE Racing, 834370780350 Toyota GR Yaris",Toyota,5,9:40.195,580.195,157.466
+80,10,AT3,"AT3 E: Max Kruse Racing, 42051 VW GOLF 7 GTI TCR DSG",VW,3,9:40.213,580.213,157.461
+81,80,SP 7,"SP 7 E: tm-racing.org, 53876 Porsche 718 Cayman GT4 Clubsport (Typ 982)",Porsche,8,9:40.416,580.4159999999999,157.406
+82,800,TCR,"TCR E: MSC Emstal e.V. im ADAC, 50283 VW GOLF 7 GTI TCR DSG",VW,6,9:40.729,580.729,157.321
+83,979,Cup 3,"Cup 3 E: SRS Team Sorg Rennsport, 38068 Porsche 718 Cayman GT4 Clubsport (Typ 982)",Porsche,7,9:41.835,581.835,157.022
+84,945,Cup 3,"Cup 3 E: Renazzo Motorport Team, E-C-009 Porsche 718 Cayman GT4 Clubsport (Typ 982)",Porsche,8,9:42.859,582.859,156.746
+85,665,BMW M240,"BMW M240E: GITI TIRE MOTORSPORT BY WS RACING, 39165 BMW M240i Racing Cup",BMW,8,9:43.317,583.317,156.623
+86,303,SP 3T,"SP 3T E: Hyundai Motorsport/ Target Competition, 41097 Hyundai Motor Company ElantraN Cup",Hyundai,9,9:45.030,585.03,156.164
+87,650,BMW M240,"BMW M240E: Adrenalin Motorsport Team Mainhattan Wheels, 41637BMW M240i Racing Cup",BMW,11,9:45.326,585.326,156.085
+88,69,SP 4T,"SP 4T E: KGL AUTO-MOTO-CLUB ST. VITH, 900591 Porsche 718 Cayman (Typ982)",Porsche,8,9:46.501,586.501,155.773
+89,310,SP 3T,"SP 3T E: FK Performance Motorsport, 48487 BMW M2 Racing (G87)",BMW,8,9:47.351,587.351,155.547
+90,382,SP 2T,"SP 2T E: TOYOTA GAZOO ROOKIE Racing, 834370780350 Toyota GR Yaris",Toyota,5,9:47.957,587.957,155.387
+91,658,BMW M240,BMW M240 BMW M240i Racing Cup,BMW,6,9:49.339,589.3389999999999,155.022
+92,410,V6,V6 Porsche Cayman GTS,Porsche,6,9:50.186,590.186,154.8
+93,414,V6,V6 Porsche 911 Carrera,Porsche,7,9:51.332,591.332,154.5
+94,321,SP 3T,"SP 3T E: Goroyan RT by Sharky Racing, -1 ARM VW GOLF 7 GTI TCR DSG",VW,6,9:54.536,594.5360000000001,153.667
+95,667,BMW M240,"BMW M240E: Breakell Racing, 373134 BMW M240i Racing Cup",BMW,7,9:55.015,595.015,153.544
+96,268,VT2 Heck,VT2 Heck Toyota Supra,Toyota,5,9:55.210,595.21,153.493
+97,480,VT2 Fron,VT2 Fron Audi S3-Lim,Audi,3,9:55.588,595.588,153.396
+98,504,VT2 Heck,"VT2 HeckE: SRS Team Sorg Rennsport, 38068 BMW 330i",BMW,8,9:56.578,596.578,153.141
+99,13,SP 3T,SP 3T VW Beetle RSR,VW,2,9:56.743,596.743,153.099
+100,440,V5,V5 Porsche Cayman CQ11,Porsche,9,9:57.437,597.437,152.921
+101,520,VT2 Heck,"VT2 HeckE: Nordique Racing, 49181 Toyota Supra",Toyota,8,9:58.221,598.221,152.721
+102,808,SP 3T,SP 3T Cupra TCR DSG,Cupra,7,9:59.052,599.052,152.509
+103,680,BMW M240,"BMW M240E: PTerting Sports by Up2Race, 50743 BMW M240i Racing Cup",BMW,7,9:59.163,599.163,152.481
+104,827,AT3,"AT3 E: Fancy by Teamwork Motorsport, Lynk&Co 03 TCR",Lynk,1,10:00.770,600.77,152.073
+105,500,VT2 Heck,"VT2 HeckE: Adrenalin Motorsport Team Mainhattan Wheels, 41637 BMW 330i",BMW,9,10:00.944,600.944,152.029
+106,652,BMW M240,"BMW M240E: Adrenalin Motorsport Team Mainhattan Wheels, 41637BMW M240i Racing Cup",BMW,9,10:01.584,601.584,151.867
+107,396,V6,"V6 E: Adrenalin Motorsport Team Mainhattan Wheels, 41637 Porsche Cayman S",Porsche,3,10:02.282,602.282,151.691
+108,455,V5,V5 Porsche Cayman CM12,Porsche,8,10:04.966,604.966,151.018
+109,471,VT2 Fron,"VT2 FronE: Auto Thomas by Jung Motorsport, 41127 Cupra Leon KL",Cupra,6,10:06.963,606.963,150.521
+110,514,VT2 Heck,"VT2 HeckE: SRS Team Sorg Rennsport, 38068 BMW 330i",BMW,8,10:07.973,607.973,150.271
+111,505,VT2 Heck,VT2 Heck BMW 328i,BMW,7,10:11.415,611.415,149.425
+112,444,V5,"V5 E: Adrenalin Motorsport Team Mainhattan Wheels, 41637Porsche Cayman CM12",Porsche,6,10:12.398,612.398,149.185
+113,448,V5,"V5 E: THOMAS MUESEKNS, 53876 Porsche Cayman CM12",Porsche,8,10:13.166,613.166,148.998
+114,488,VT2 Fron,"VT2 FronE: SRS Team Sorg Rennsport, 38068 BMW 128ti",BMW,8,10:18.775,618.775,147.648
+115,651,BMW M240,"BMW M240E: Adrenalin Motorsport Team Mainhattan Wheels, 41637BMW M240i Racing Cup",BMW,8,10:20.657,620.657,147.2
+116,317,SP 3T,"SP 3T E: Bulldog Racing, 54132 MINI John Cooper Works Pro",Unknown,3,10:25.075,625.075,146.16
+117,445,V5,V5 Porsche Cayman CM12,Porsche,6,10:27.585,627.585,145.575
+118,677,BMW M240,BMW M240 BMW M240i Racing Cup,BMW,8,10:30.733,630.733,144.849
+119,501,VT2 Heck,"VT2 HeckE: Adrenalin Motorsport Team Mainhattan Wheels, 41637 BMW 330i",BMW,6,10:30.848,630.848,144.822
+120,100,Unknown,BMW 325i BMW 325i (e90),BMW,5,10:32.001,632.001,144.558
+121,418,V6,"V6 E: SRS Team Sorg Rennsport, 38068 Porsche Cayman 718",Porsche,6,10:32.948,632.948,144.342
+122,700,Unknown,BMW 325i BMW 325i (e90),BMW,7,10:34.786,634.7860000000001,143.924
+123,472,VT2 Fron,"VT2 FronE: Auto Thomas by Jung Motorsport, 41127 Cupra Leon KL",Cupra,4,10:34.805,634.805,143.919
+124,506,VT2 Heck,"VT2 HeckE: GITI TIRE MOTORSPORT BY WS RACING, 39165 BMW 330i",BMW,8,10:39.938,639.938,142.765
+125,542,BMW M240,"BMW M240E: Keeevin Sports and Racing, 41661 BMW M240i Racing Cup",BMW,7,10:41.260,641.26,142.471
+126,101,Unknown,BMW 325i BMW 325i (e90),BMW,9,11:04.124,664.124,137.566
+127,300,SP 3T,SP 3T Dacia Logan,Unknown,3,11:07.236,667.236,136.924
+128,466,VT2 Fron,"VT2 FronE: Walkenhorst Motorsport, Hyundai Motor Company I30N",Hyundai,5,11:08.388,668.388,136.688
+129,277,Unknown,SP 3 BMW 318ti (E36),BMW,4,11:24.609,684.609,133.45
+130,502,VT2 Heck,"VT2 HeckE: GITI TIRE MOTORSPORT BY WS RACING, 39165 BMW 330i",BMW,5,11:36.430,696.43,131.184

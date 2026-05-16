@@ -1,0 +1,9 @@
+pandas
+numpy
+plotly
+streamlit
+matplotlib
+seaborn
+pdfplumber
+sqlalchemy
+sqlite3
